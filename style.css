@@ -157,6 +157,15 @@ fieldset.field legend {
   font-weight: 500;
 }
 
+#submit-btn:disabled {
+  background-color: #d6d6d6;
+  color: #888888;
+  border: 1px solid #d6d6d6;
+  cursor: not-allowed;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
 #guest-name {
   width: 100%;
   padding: 0.85rem 1rem;
